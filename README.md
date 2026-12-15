@@ -10,6 +10,9 @@ A Python application designed to help university students calculate their GPA an
 - Scholarship target tracking (3.5 GPA).
 - Graphical user interface using Tkinter.
 - Input validation and reset functionality.
+- ## Application Preview
+
+![Smart GPA Calculator](screenshot.png)
 
 ## Technologies Used
 
